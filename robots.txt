@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://calculadorasclaras.github.io/estoicismo-practico/sitemap.xml
+Sitemap: https://calculadorasclaras.github.io/estoicismo-practico/sitemap.txt
